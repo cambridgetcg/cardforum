@@ -4,7 +4,7 @@ A trading-card exchange that matches people through chains of local swaps, so th
 has to cross a border. New trades ended in 2026; the code stays as a record and serves what
 was already agreed.
 
-It is a Next.js app with PostgreSQL and Prisma. [CLAUDE.md](CLAUDE.md) explains the idea and
+It is a Next.js app with PostgreSQL and Prisma. [AI.md](AI.md) explains the idea and
 the layout.
 
 ```sh
