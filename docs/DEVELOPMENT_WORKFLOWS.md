@@ -726,7 +726,7 @@ README.md: Quick start (5 min setup)
     ├── git clone → npm install → docker compose up → npm run dev
     └── Seed data: npm run db:seed
     ↓
-CLAUDE.md: Architecture overview
+AI.md: Architecture overview
     ├── Domain glossary
     ├── Tech stack
     └── Key commands
